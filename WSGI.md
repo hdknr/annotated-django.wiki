@@ -1,1 +1,2 @@
 - [PEP 0333 -- Python Web Server Gateway Interface v1.0](https://www.python.org/dev/peps/pep-0333/)
+- [20.4. wsgiref — WSGI ユーティリティとリファレンス実装](http://docs.python.jp/2/library/wsgiref.html)
