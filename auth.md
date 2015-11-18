@@ -6,3 +6,13 @@
 - [パーミッションmixinで確認(has_perm, has_perms, has_module_perms)](https://github.com/hdknr/annotated-django/commit/257bc2239d958f9f4963288247c7d34ca7e26fa8)
 
 - [AbstractUser は PermissionsMixin によりパーミッション判定を実装する](https://github.com/hdknr/annotated-django/commit/0a70dd68ddd93697e2928e522f89f3bfe89974d5)
+
+~~~py
+In [1]: from django.contrib.auth.models import User
+
+In [2]: User.objects.last().has_perm('auth.change_user')
+Out[2]: False
+
+In [3]: User.objects.first().has_perm('auth.change_user')
+Out[3]: True
+~~~
