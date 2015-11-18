@@ -16,3 +16,9 @@ Out[2]: False
 In [3]: User.objects.first().has_perm('auth.change_user')
 Out[3]: True
 ~~~
+
+- get_by_natural_key
+~~~py
+In [5]: Permission.objects.get_by_natural_key('change_user', 'auth', 'user')
+Out[5]: <Permission: auth | user | Can change user>
+~~~
