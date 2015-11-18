@@ -1,2 +1,2 @@
 - [WSGI](WSGI)
-- [auth]
+- [auth](auth)
