@@ -4,3 +4,5 @@
 - [content_type + codename でパーミッション管理されている](https://github.com/hdknr/annotated-django/commit/00bc14cd4b7fb4242f021a3731ddd98cefe3315c)
 - [has_module_permissionはユーザーがモデルに対して持っているパーミッションのうちどれかのapp_labelが合えばTrue](https://github.com/hdknr/annotated-django/commit/86703ba156fe0721037d4c6e45d1e4e96a1f5779)
 - [パーミッションmixinで確認(has_perm, has_perms, has_module_perms)](https://github.com/hdknr/annotated-django/commit/257bc2239d958f9f4963288247c7d34ca7e26fa8)
+
+- [AbstractUser は PermissionsMixin によりパーミッション判定を実装する](https://github.com/hdknr/annotated-django/commit/0a70dd68ddd93697e2928e522f89f3bfe89974d5)
