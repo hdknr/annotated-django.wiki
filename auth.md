@@ -2,3 +2,4 @@
 ## Permission
 
 - [content_type + codename でパーミッション管理されている](https://github.com/hdknr/annotated-django/commit/00bc14cd4b7fb4242f021a3731ddd98cefe3315c)
+- [has_module_permissionはユーザーがモデルに対して持っているパーミッションのうちどれかのapp_labelが合えばTrue](https://github.com/hdknr/annotated-django/commit/86703ba156fe0721037d4c6e45d1e4e96a1f5779)
