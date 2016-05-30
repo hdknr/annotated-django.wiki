@@ -1,3 +1,7 @@
 - [デフォルトストレージ](https://github.com/hdknr/annotated-django/commit/6efba94edccb4a8ad5b204ce3eac5744215d3496)
 - [dbshell](https://github.com/hdknr/annotated-django/commit/6e0886c46399d11d30c6c5dcad11cbf03d15092e)
 - [staticファイルの配置](https://github.com/hdknr/annotated-django/commit/d45c0a191c40054af7437b078a3391dc3f12c6b7)
+
+## Mails
+
+- [メッセージID生成](https://github.com/hdknr/annotated-django/commit/cdb6db05af73961bd1d5ff07e3e012ce0857b670)
