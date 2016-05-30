@@ -1,8 +1,10 @@
 ## Fields
 
 - [ファイルのパスの取得](https://github.com/hdknr/annotated-django/commit/99f7cfb40d4805982d6b37aeb21b2ac07b1a9334)
+- [モデルフィールドの検証(validateメソッド)](https://github.com/hdknr/annotated-django/commit/a33e9a9dc10ab9a3852104f0d2cd8d976cd4b94a)
 
 ## Relation
 
 - [OneToOneFieldで参照されているオブジェクトも強制作成するには、create() をオーバーライド
 ](https://github.com/hdknr/annotated-django/commit/d5ecce0ce921883160cfb5bb8394a33c000d986b)
+
