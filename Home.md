@@ -6,3 +6,4 @@
 - [core](core)
 - [admin](admin)
 - [models](models)
+- [GeoDjango](GeoDjango)
