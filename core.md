@@ -7,3 +7,4 @@
 - [メッセージID生成](https://github.com/hdknr/annotated-django/commit/cdb6db05af73961bd1d5ff07e3e012ce0857b670)
 - [connectionの指定](https://github.com/hdknr/annotated-django/commit/d432556ad5c8f6b2354a3c12c9e5288242e7795c)
 - [sendmail(): connectionはsmtplib.SMTPもしくはsmtplib.SMTP_SSL](https://github.com/hdknr/annotated-django/commit/7c0057bb82a0f630ab151635bf1c8fe2cb59ed12)
+- [SafeMIMEText でメッセージを構成する](https://github.com/hdknr/annotated-django/commit/18a9a27df0c72ee15eafb7922be3ba966c1876fa)
