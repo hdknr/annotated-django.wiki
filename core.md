@@ -1,1 +1,2 @@
 - [デフォルトストレージ](https://github.com/hdknr/annotated-django/commit/6efba94edccb4a8ad5b204ce3eac5744215d3496)
+- [dbshell](https://github.com/hdknr/annotated-django/commit/6e0886c46399d11d30c6c5dcad11cbf03d15092e)
