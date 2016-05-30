@@ -1,3 +1,4 @@
 - [WSGI](WSGI)
 - [auth](auth)
 - [forms](forms)
+- [i18n](i18n)
