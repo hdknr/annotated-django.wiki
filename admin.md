@@ -3,3 +3,4 @@
 - [オーバーライド可能なテンプレートファイル](https://github.com/hdknr/annotated-django/commit/f540ae9890a1b85568f4fe3eb5c0ae6d1c2405b1)
 - [ログインフォーム](https://github.com/hdknr/annotated-django/commit/314717ab187160b51a1f62d7566268df3b0d9606)
 - [add/change](https://github.com/hdknr/annotated-django/commit/45886b67e6d210c365ce1e9a6533db2757906840)
+- ["サイトで表示"](https://github.com/hdknr/annotated-django/commit/b81f9b0061ba7ed2e71897a8c6352cf54a36fbd6)
