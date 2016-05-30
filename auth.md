@@ -25,3 +25,7 @@ Out[3]: True
 In [5]: Permission.objects.get_by_natural_key('change_user', 'auth', 'user')
 Out[5]: <Permission: auth | user | Can change user>
 ~~~
+
+## Session
+
+- [最後のアクセスdatetimeはセッションでわかるか?](https://github.com/hdknr/annotated-django/commit/e79979bbb8fd12ecf56442442c81aa27478d718e)
