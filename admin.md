@@ -8,3 +8,4 @@
 - [changeliset_view : opts としてモデルの _meta が渡る
 ](https://github.com/hdknr/annotated-django/commit/46055a26216509cac6a1e393c155ca58e8967478)
 - [get_form(): フォームクラス](https://github.com/hdknr/annotated-django/commit/398d314a392782a047c77cfce1c0730b61c88638)
+- [change_view() でコンテキストデータを追加する](https://github.com/hdknr/annotated-django/commit/bfd436977bf84eea6b5d0ac8b2df251bf7fd25c4)
