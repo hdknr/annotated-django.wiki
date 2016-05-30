@@ -2,3 +2,4 @@
 - [アプリケーションの一覧](https://github.com/hdknr/annotated-django/commit/b8d805122053258ebecd92e1562d33270d69e043)
 - [オーバーライド可能なテンプレートファイル](https://github.com/hdknr/annotated-django/commit/f540ae9890a1b85568f4fe3eb5c0ae6d1c2405b1)
 - [ログインフォーム](https://github.com/hdknr/annotated-django/commit/314717ab187160b51a1f62d7566268df3b0d9606)
+- [add/change](https://github.com/hdknr/annotated-django/commit/45886b67e6d210c365ce1e9a6533db2757906840)
