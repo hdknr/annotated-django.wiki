@@ -1,0 +1,1 @@
+- [change_form.html の拡張](https://github.com/hdknr/annotated-django/commit/11870b1199fd2379b4d67be77028456538b3ad51)
