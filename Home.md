@@ -3,3 +3,4 @@
 - [forms](forms)
 - [i18n](i18n)
 - [utils](utils)
+- [core](core)
