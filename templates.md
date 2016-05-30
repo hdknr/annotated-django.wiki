@@ -1,2 +1,3 @@
 - [inclusion_tag](https://github.com/hdknr/annotated-django/commit/16c0ae6c607f4120e11727c0ad415f3cc07c2da6)
 - [settings.TEMPLATES に設定をすること(1.10で必須)](https://github.com/hdknr/annotated-django/commit/8748a45423c64aa0c06d67b4a4f2d06022e06438)
+- [Shift-JISテンプレート](https://github.com/hdknr/annotated-django/commit/c7af2a69e6159e76755ef60eef92300014df5fad)
