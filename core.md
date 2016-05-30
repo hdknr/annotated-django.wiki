@@ -1,0 +1,1 @@
+- [デフォルトストレージ](https://github.com/hdknr/annotated-django/commit/6efba94edccb4a8ad5b204ce3eac5744215d3496)
