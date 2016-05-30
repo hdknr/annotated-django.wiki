@@ -7,4 +7,5 @@
 - [admin](admin)
 - [models](models)
 - [views](views)
+- [templates](templates)
 - [GeoDjango](GeoDjango)
