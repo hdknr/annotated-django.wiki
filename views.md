@@ -1,0 +1,1 @@
+- [generic:ビュークラスを作成し、HTTPのメソッド名をもとに実際のメソッドを呼び出す](https://github.com/hdknr/annotated-django/commit/e426d08dc2475a14877fd37e20e2b445d8e0b634)
