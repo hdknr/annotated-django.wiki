@@ -1,0 +1,1 @@
+- [query.GeoQuerySet を継承すること](https://github.com/hdknr/annotated-django/commit/4ad8d87962de87daff949a7230bba141e67bc678)
