@@ -11,3 +11,4 @@
 
 - [slugの検証を validate_slug で行うが、実際は正規表現バリデータ](https://github.com/hdknr/annotated-django/commit/8cdec848f8f97cc7085435f987a5908dd5c0fcd4)
 - [モデルフィールドで validators を設定](https://github.com/hdknr/annotated-django/commit/95e01f4ad416f889c88a07900652552fbf487cf2)
+- [フォームフィールドのバリデータを動的に設定](https://github.com/hdknr/annotated-django/commit/f9c0c15ff0278f83be334b9604dfdec82276730a)
