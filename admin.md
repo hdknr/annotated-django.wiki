@@ -10,3 +10,4 @@
 - [get_form(): フォームクラス](https://github.com/hdknr/annotated-django/commit/398d314a392782a047c77cfce1c0730b61c88638)
 - [change_view() でコンテキストデータを追加する](https://github.com/hdknr/annotated-django/commit/bfd436977bf84eea6b5d0ac8b2df251bf7fd25c4)
 - [コンテキストデータ](https://github.com/hdknr/annotated-django/commit/92dee9efd14ce746da05d3f2d77dac8aab3ea485)
+- [change_form.html: extraheadブロックで追加のCSS/JSを記載する](https://github.com/hdknr/annotated-django/commit/aaf3c0129a2e8d9fb70d66373d4c49d3070b5fd5)
