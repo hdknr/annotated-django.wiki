@@ -5,3 +5,5 @@
 - [add/change](https://github.com/hdknr/annotated-django/commit/45886b67e6d210c365ce1e9a6533db2757906840)
 - ["サイトで表示"](https://github.com/hdknr/annotated-django/commit/b81f9b0061ba7ed2e71897a8c6352cf54a36fbd6)
 - [ ManyToManyFieldがあるモデルの保存後の処理は、save_relatedで](https://github.com/hdknr/annotated-django/commit/c19e211642292c7453e0630f84b926f4b8d41411)
+- [changeliset_view : opts としてモデルの _meta が渡る
+](https://github.com/hdknr/annotated-django/commit/46055a26216509cac6a1e393c155ca58e8967478)
