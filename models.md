@@ -2,6 +2,7 @@
 
 - [ファイルのパスの取得](https://github.com/hdknr/annotated-django/commit/99f7cfb40d4805982d6b37aeb21b2ac07b1a9334)
 - [モデルフィールドの検証(validateメソッド)](https://github.com/hdknr/annotated-django/commit/a33e9a9dc10ab9a3852104f0d2cd8d976cd4b94a)
+- [モデルのフィールドに値をセットする](https://github.com/hdknr/annotated-django/commit/7b8730ea8c15b1d48114d9b59f40b06459076004)
 
 ## Relation
 
