@@ -1,6 +1,7 @@
 
 ## Permission
 
+- [マイグレーションの時にモデルパーミッションを登録する](https://github.com/hdknr/annotated-django/commit/153eba99ead81b84722829c350f0e03fa2cfc60b)
 - [セッションキーよりユーザーを特定](https://github.com/hdknr/annotated-django/commit/631428776fafe082a76062a3ec3152925d042b00)
 - [COOKIEよりセッションオブジェクトを生成
 ](https://github.com/hdknr/annotated-django/commit/28e42b28b9cd967f6f044ac4dee08b0a23f454e3)
