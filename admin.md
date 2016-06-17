@@ -1,3 +1,4 @@
+- [ModelAdmin.exclude](https://github.com/hdknr/annotated-django/commit/471548d2e76e1f8302cc88eca33fec8c309c7d63)
 - [ModelAdmin.save_form をオーバーライドする
 ](https://github.com/hdknr/annotated-django/commit/bc20419af707906c6488819b103dc62c361fda21)
 - [change_form.html の拡張](https://github.com/hdknr/annotated-django/commit/11870b1199fd2379b4d67be77028456538b3ad51)
