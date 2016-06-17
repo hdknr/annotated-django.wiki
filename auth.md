@@ -1,6 +1,8 @@
 
 ## Permission
 
+- [has_perm で settings.AUTHENTICATION_BACKENDSを使ってオブジェクトへのパーミッションを評価
+](https://github.com/hdknr/annotated-django/commit/2b1e2249cf7632a8b029b1c32948fe23f976cca5)
 - [マイグレーションの時にモデルパーミッションを登録する](https://github.com/hdknr/annotated-django/commit/153eba99ead81b84722829c350f0e03fa2cfc60b)
 - [セッションキーよりユーザーを特定](https://github.com/hdknr/annotated-django/commit/631428776fafe082a76062a3ec3152925d042b00)
 - [COOKIEよりセッションオブジェクトを生成
