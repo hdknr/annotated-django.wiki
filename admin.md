@@ -1,3 +1,5 @@
+- [ModelAdmin.save_form をオーバーライドする
+](https://github.com/hdknr/annotated-django/commit/bc20419af707906c6488819b103dc62c361fda21)
 - [change_form.html の拡張](https://github.com/hdknr/annotated-django/commit/11870b1199fd2379b4d67be77028456538b3ad51)
 - [アプリケーションの一覧](https://github.com/hdknr/annotated-django/commit/b8d805122053258ebecd92e1562d33270d69e043)
 - [オーバーライド可能なテンプレートファイル](https://github.com/hdknr/annotated-django/commit/f540ae9890a1b85568f4fe3eb5c0ae6d1c2405b1)
