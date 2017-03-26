@@ -13,7 +13,7 @@
 - [パーミッションモデル](https://github.com/hdknr/annotated-django/commit/2b106104e0f2eb3f88592ef0aab41c9170bcbadc)
 - [AbstractUser は PermissionsMixin によりパーミッション判定を実装する](https://github.com/hdknr/annotated-django/commit/0a70dd68ddd93697e2928e522f89f3bfe89974d5)
 - [ビューのパーミッションチェック](https://github.com/hdknr/annotated-django/commit/425a72cc0cd1e2affd7eb7ddf804c120e3eaf4a8)
-
+- [デフォルトのパーミッション名(Permission.name)](https://github.com/hdknr/annotated-django/commit/da2ee96d9fa58cab6e78c1bbe985cbc9cb106051)
 ~~~py
 In [1]: from django.contrib.auth.models import User
 
