@@ -1,1 +1,2 @@
+- [バックエンドでメールを送る](https://github.com/hdknr/annotated-django/commit/910218237606e21302da7e7a235372a228ae1700)
 - [パスワードリセット](https://github.com/hdknr/annotated-django/commit/f21e2c5ffa0d3d1ddaa95afa0db93057cff70095)
