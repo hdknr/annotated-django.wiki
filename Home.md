@@ -9,3 +9,4 @@
 - [views](views)
 - [templates](templates)
 - [GeoDjango](GeoDjango)
+- [mails](mails)
