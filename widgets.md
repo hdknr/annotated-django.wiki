@@ -1,0 +1,1 @@
+- [Django 1.11 compatibility issue - `cannot import name flatatt`](https://github.com/carltongibson/django-filter/issues/673)
