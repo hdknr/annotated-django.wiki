@@ -1,1 +1,2 @@
 - [Django 1.11 compatibility issue - `cannot import name flatatt`](https://github.com/carltongibson/django-filter/issues/673)
+- [レンダラを指定する方式に変更/Djangoのレンダラはテンプレートでレンダリング](https://github.com/hdknr/annotated-django/commit/f9b2c245b267c72c812a4bbda201a9394acc720a)
