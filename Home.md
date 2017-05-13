@@ -11,3 +11,4 @@
 - [GeoDjango](GeoDjango)
 - [mails](mails)
 - [url](url)
+- [widgets](widgets)
