@@ -12,3 +12,4 @@
 - [mails](mails)
 - [url](url)
 - [widgets](widgets)
+- [middleware](middleware)
