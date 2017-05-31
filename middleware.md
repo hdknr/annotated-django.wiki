@@ -1,0 +1,1 @@
+- [インターフェースが変更されたので互換性担保Mixinがある](https://github.com/hdknr/annotated-django/commit/fdae3fbd69653564895eb8739d7b180f34849dfa)
