@@ -1,0 +1,1 @@
+- [データベースフィールド](https://github.com/hdknr/annotated-django/commit/1692fe25c4b311ad35f40feddfcdd46756b41be2)
