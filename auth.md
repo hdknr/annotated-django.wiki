@@ -30,6 +30,10 @@ In [5]: Permission.objects.get_by_natural_key('change_user', 'auth', 'user')
 Out[5]: <Permission: auth | user | Can change user>
 ~~~
 
+### 認証バックエンド
+
+- [認証バックエンド has_perm でユーザーのパーミッションを確認する](https://github.com/hdknr/annotated-django/commit/2b015c3e4930ab09bf18e28abc89bfeb3e7c0ffd)
+
 ## Session
 
 - [最後のアクセスdatetimeはセッションでわかるか?](https://github.com/hdknr/annotated-django/commit/e79979bbb8fd12ecf56442442c81aa27478d718e)
