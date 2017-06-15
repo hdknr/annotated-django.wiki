@@ -1,1 +1,2 @@
 - [session_data は JSON化文字列の先頭にそのハッシュ + ':' をつける](https://github.com/hdknr/annotated-django/commit/813622e39cd34428596d14a6477fae1b8be6078d)
+- [セッションキー](https://github.com/hdknr/annotated-django/commit/d5b140c0b6916a0809284780318aa6177d314f80)
