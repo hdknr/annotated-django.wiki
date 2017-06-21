@@ -14,3 +14,4 @@
 - [widgets](widgets)
 - [middleware](middleware)
 - [session](session)
+- [validators](validators)
