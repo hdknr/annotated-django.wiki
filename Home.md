@@ -15,3 +15,4 @@
 - [middleware](middleware)
 - [session](session)
 - [validators](validators)
+- [redirect](redirect)
