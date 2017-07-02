@@ -11,3 +11,7 @@
 
 - [inclusion_tag](https://github.com/hdknr/annotated-django/commit/16c0ae6c607f4120e11727c0ad415f3cc07c2da6)
 - [static](https://github.com/hdknr/annotated-django/commit/13272ffb9a5c2e97086a859d8dca67db1e27f67d)
+
+## レンダリング
+
+- [render() : WSGIRequestが指定されるとRequestContext,されないと Context](https://github.com/hdknr/annotated-django/commit/dcaaa1c6fe8fb4942d1d4d645ca6938691230651)
