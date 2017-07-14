@@ -37,3 +37,7 @@ Out[5]: <Permission: auth | user | Can change user>
 ## Session
 
 - [最後のアクセスdatetimeはセッションでわかるか?](https://github.com/hdknr/annotated-django/commit/e79979bbb8fd12ecf56442442c81aa27478d718e)
+
+## パスワード
+
+- [検証](https://github.com/hdknr/annotated-django/commit/ec6f0d554255b2307411a620cd1f7a170f4b2615)
