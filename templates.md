@@ -15,3 +15,7 @@
 ## レンダリング
 
 - [render() : WSGIRequestが指定されるとRequestContext,されないと Context](https://github.com/hdknr/annotated-django/commit/dcaaa1c6fe8fb4942d1d4d645ca6938691230651)
+
+## パッケージ
+
+- [django-sekizai](https://django-sekizai.readthedocs.io/en/latest/)
