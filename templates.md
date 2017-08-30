@@ -18,4 +18,4 @@
 
 ## パッケージ
 
-- [django-sekizai](https://django-sekizai.readthedocs.io/en/latest/)
+- [django-sekizai](https://django-sekizai.readthedocs.io/en/latest/) : プレースホルダー管理
