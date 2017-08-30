@@ -13,7 +13,7 @@
 ## Tree
 
 - [django-treebeard/django-treebeard](https://github.com/django-treebeard/django-treebeard) : [docs](http://django-treebeard.readthedocs.io/en/latest/)
-    - [Adjacency List trees](http://django-treebeard.readthedocs.io/en/latest/al_tree.html)
+    - [Adjacency List trees](http://django-treebeard.readthedocs.io/en/latest/al_tree.html) : [隣接リスト](https://ja.wikipedia.org/wiki/%E9%9A%A3%E6%8E%A5%E3%83%AA%E3%82%B9%E3%83%88)
     - [Materialized Path trees](http://django-treebeard.readthedocs.io/en/latest/mp_tree.html)
     - [Nested Sets trees
 ](http://django-treebeard.readthedocs.io/en/latest/ns_tree.html)
