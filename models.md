@@ -10,6 +10,11 @@
 ](https://github.com/hdknr/annotated-django/commit/d5ecce0ce921883160cfb5bb8394a33c000d986b)
 
 
+## Tree
+
+- [django-treebeard/django-treebeard](https://github.com/django-treebeard/django-treebeard) : [docs](http://django-treebeard.readthedocs.io/en/latest/)
+
+
 ## Backends
 
 - [MySQL](MySQL)
