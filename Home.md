@@ -1,3 +1,9 @@
+# Resource
+
+- [rosarior/awesome-django](https://github.com/rosarior/awesome-django)
+
+# Topics
+
 - [WSGI](WSGI)
 - [auth](auth)
 - [forms](forms)
