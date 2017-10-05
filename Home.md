@@ -1,6 +1,7 @@
 # Resource
 
 - [rosarior/awesome-django](https://github.com/rosarior/awesome-django)
+- [Awesome Python：素晴らしい Python フレームワーク・ライブラリ・ソフトウェア・リソースの数々](https://qiita.com/h_network21/items/34c91d4ee0b54bd7cb8b)
 
 # Topics
 
