@@ -1,4 +1,4 @@
-- Issue #18
+- [Issue #18](https://github.com/hdknr/annotated-django/issues/18)
 - [ModelAdmin.exclude](https://github.com/hdknr/annotated-django/commit/471548d2e76e1f8302cc88eca33fec8c309c7d63)
 - [ModelAdmin.save_form をオーバーライドする
 ](https://github.com/hdknr/annotated-django/commit/bc20419af707906c6488819b103dc62c361fda21)
